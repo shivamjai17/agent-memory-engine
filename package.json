@@ -1,0 +1,17 @@
+{
+  "name": "agent-memory-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Human-in-the-loop memory & personalization engine for an AI customer-success assistant",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../web && npm install",
+    "start": "cd server && npm start",
+    "web": "cd web && npm run dev",
+    "demo": "cd server && npm run demo",
+    "test": "cd server && npm test",
+    "typecheck": "cd server && npm run typecheck && cd ../web && npm run typecheck"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
