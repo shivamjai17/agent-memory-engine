@@ -16,7 +16,7 @@ Extraction proposes, people dispose, and retrieval only ever sees approved memor
 
 ## Architecture
 
-![Architecture](agent-memory-engine/architecture.png)
+![Architecture](docs/architecture.png)
 
 Each layer has one job and talks only to the layer below it:
 
